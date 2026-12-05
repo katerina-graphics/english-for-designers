@@ -23,6 +23,9 @@ I spotted this one while I was out running. Fallen maple leaves on the asphalt h
 
 **Finding and finishing**
 - find / found (1 / 1), spot / spotted (1 / 2), finish (2), complete (2), last (1), already (3), waiting (2)
+  
+### Choosing the words
+From these groups, I chose the words that carried the most meaning in the fewest syllables. I wanted the haiku to focus on the letter and the leaves rather than on me, and to hint at the shape of the Z instead of naming it directly.
 
 [← See the result](index.md)
 
