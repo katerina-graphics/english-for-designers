@@ -14,6 +14,8 @@ Check out my work at [khrselova.cz](https://www.khrselova.cz)!
 ## Featured projects
 
 ### Fusion Fitness
+![Fusion Fitness](img/fusion-fitness.jpg)
 *Rebranding for a fitness centre, created directly with the client.*
+
 I chose this project because it connects my two passions: sport and design.
 It shows how I build a full identity, from logo to real-life use.
