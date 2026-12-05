@@ -53,4 +53,7 @@ to its character. I chose this project to show my range. I approach every
 client individually and tailor the identity to fit, just like a good piece
 of fabric.
 
+## Presentation
+[View my First Impressions presentation (PDF)](pdf/presentation-first-impressions.pdf)
+
 [← Back to the home page](../)
