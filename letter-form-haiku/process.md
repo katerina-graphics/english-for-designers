@@ -28,3 +28,5 @@ I spotted this one while I was out running. Fallen maple leaves on the asphalt h
 From these groups, I chose the words that carried the most meaning in the fewest syllables. I wanted the haiku to focus on the letter and the leaves rather than on me, and to hint at the shape of the Z instead of naming it directly.
 
 [← See the result](index.md)
+
+[← Back to the home page](../)
