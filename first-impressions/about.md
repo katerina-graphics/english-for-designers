@@ -19,7 +19,9 @@ Creative Communication) in Prague. I'm in the third year of the bachelor's
 programme in Graphic and Media Design.
 
 I worked for two years at Grafické studio Eternia. Today, I work as a
-graphic designer at the studio Sitta Product.
+graphic designer at the studio Sitta Product. I also work at an auction
+house, which inspires me a lot. Being surrounded by art every day keeps
+showing me new ideas.
 
 ## Sport and branding
 
