@@ -1,5 +1,5 @@
 # First Impressions
-**Hanshake**
+**Handshake**
 
 Hi, I'm Káťa! I'm a graphic designer currently studying at VŠKK. I've also had the chance to work in a couple of design studios.
 Sport is a big part of my life, so I love bringing it into branding. But honestly, I'm excited about pretty much any new brand concept. I enjoy getting to know a brand, figuring out what makes it special and giving it a visual identity that feels right.
