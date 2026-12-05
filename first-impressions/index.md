@@ -6,3 +6,7 @@ Sport is a big part of my life, so I love bringing it into branding. But honestl
 Check out my work at [khrselova.cz](https://www.khrselova.cz)!
 
 [→ Get to know me more](about.md)
+
+**Business cards**
+
+![katerina Graphics business cards](img/business_cards_mockup.jpg)
