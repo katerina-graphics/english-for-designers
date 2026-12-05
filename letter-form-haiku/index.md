@@ -1,6 +1,6 @@
 # Letterform & Haiku
 
-![Letterform](letterform.HEIC)
+![Letterform](letterform.jpg)
 
 Maple leaves zigzag  
 across the sunlit asphalt  
