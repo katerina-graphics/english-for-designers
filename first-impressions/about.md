@@ -44,4 +44,4 @@ Have a new brand or one that needs a fresh start? I'd love to hear about it.
 - Instagram: [@katerina.graphics](https://www.instagram.com/katerina.graphics/)
 - Portfolio: [khrselova.cz](https://www.khrselova.cz/)
 
-[← Go back](index.html)
+[← Back to the home page](../)
