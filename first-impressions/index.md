@@ -52,3 +52,5 @@ visual. Látky Rudolf is a traditional brand, so I had to adapt the identity
 to its character. I chose this project to show my range. I approach every
 client individually and tailor the identity to fit, just like a good piece
 of fabric.
+
+[← Back to the home page](../)
